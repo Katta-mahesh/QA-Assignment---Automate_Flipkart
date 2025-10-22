@@ -70,12 +70,13 @@ public class TestCases {
                 By.xpath("//span[contains(@id,'productRating')]/div"), starRating);
         Assert.assertTrue(status);
 
-        System.out.println("Ending Test Case 01");
+        System.out.println("Ending Test Case 01 ");
+
     }
 
     @Test(enabled = true)
     public void testCase02() throws InterruptedException {
-        System.out.println("Beginning Test case 02");
+        System.out.println("Beginning  Test Case 02");
 
         int discount = 17;
         driver.get("https://www.flipkart.com/");
